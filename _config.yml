@@ -42,15 +42,15 @@ avatar: "/img/icon.jpg"
 
 # Personalize the colors in your website. Colour values can be any valid CSS colour
 
-navbar-col: "#F5F5F5"
-navbar-text-col: "#404040"
-navbar-children-col: "#F5F5F5"
-page-col: "#FFFFFF"
-link-col: "#008AFF"
-hover-col: "#0085A1"
-footer-col: "#F5F5F5"
-footer-text-col: "#777777"
-footer-link-col: "#404040"
+navbar-col: "#F8FAF8"
+navbar-text-col: "#243D38"
+navbar-children-col: "#F8FAF8"
+page-col: "#F4F7F5"
+link-col: "#176B68"
+hover-col: "#C45D45"
+footer-col: "#193A35"
+footer-text-col: "#E7EEEB"
+footer-link-col: "#FFFFFF"
 
 # Alternatively, the navbar, footer, and page background can be set to use background images
 # instead of colour
